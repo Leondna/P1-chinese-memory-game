@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>P1 华文记忆配对游戏 — 汉字 & 拼音</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div>
+        <h1>汉字 &amp; 拼音 配对游戏</h1>
+        <p class="sub">翻开两张卡片，把汉字和正确的拼音配对。</p>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><span class="label">步数</span><span id="moves" class="value">0</span></div>
+        <div class="stat"><span class="label">成功配对</span><span id="matches" class="value">0</span></div>
+        <button id="resetBtn" class="btn" type="button">重新开始</button>
+      </div>
+    </header>
+
+    <section class="boardWrap">
+      <div id="board" class="board"></div>
+
+      <div id="win" class="win" hidden>
+        <div class="winCard">
+          <h2>全部配对成功！</h2>
+          <p>太棒了，你的大脑刚刚做了个俯卧撑 💪</p>
+          <p class="small">步数：<span id="winMoves">0</span></p>
+          <button id="playAgainBtn" class="btn" type="button">再玩一次</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
